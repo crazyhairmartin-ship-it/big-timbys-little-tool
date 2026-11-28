@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:18:22.447Z",
+  "generatedAt": "2026-11-28T22:04:06.856Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
@@ -7,6 +7,12 @@
   "backfillDays": 370,
   "count": 168,
   "posts": [
+    {
+      "ts": 1795824000000,
+      "title": "November 28th Downtime",
+      "url": "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1",
+      "category": "Technical"
+    },
     {
       "ts": 1795737600000,
       "title": "The Chosen Commander - Post-Quest Activities Poll Blog",
@@ -1008,12 +1014,6 @@
       "title": "Sailing: Week One Feedback & Fixes",
       "url": "https://secure.runescape.com/m=news/sailing-week-one-feedback--fixes?oldschool=1",
       "category": "Game Updates"
-    },
-    {
-      "ts": 1763856000000,
-      "title": "The Official OSRS Podcast Episode 3 With Alan Walker",
-      "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-3-with-alan-walker?oldschool=1",
-      "category": "Community"
     }
   ]
 }
