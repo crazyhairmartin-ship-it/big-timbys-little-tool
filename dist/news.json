@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T22:05:06.000Z",
+  "generatedAt": "2026-12-01T05:37:20.858Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 168,
+  "count": 167,
   "posts": [
     {
       "ts": 1795824000000,
@@ -1008,12 +1008,6 @@
       "title": "The Official OSRS Podcast Episode 4 With Guzu",
       "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-4-with-guzu?oldschool=1",
       "category": "Community"
-    },
-    {
-      "ts": 1764115200000,
-      "title": "Sailing: Week One Feedback & Fixes",
-      "url": "https://secure.runescape.com/m=news/sailing-week-one-feedback--fixes?oldschool=1",
-      "category": "Game Updates"
     }
   ]
 }
