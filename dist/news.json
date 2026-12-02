@@ -1,12 +1,18 @@
 {
-  "generatedAt": "2026-12-01T05:37:20.858Z",
+  "generatedAt": "2026-12-02T12:59:10.528Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 167,
+  "count": 168,
   "posts": [
+    {
+      "ts": 1796083200000,
+      "title": "The Graveyard and TFA Tweaks",
+      "url": "https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1",
+      "category": "Game Updates"
+    },
     {
       "ts": 1795824000000,
       "title": "November 28th Downtime",
@@ -15,15 +21,15 @@
     },
     {
       "ts": 1795737600000,
-      "title": "The Chosen Commander - Post-Quest Activities Poll Blog",
-      "url": "https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
-      "category": "Future Updates"
-    },
-    {
-      "ts": 1795737600000,
       "title": "Community Spotlight: Chunk Accounts",
       "url": "https://secure.runescape.com/m=news/community-spotlight-chunk-accounts?oldschool=1",
       "category": "Community"
+    },
+    {
+      "ts": 1795737600000,
+      "title": "The Chosen Commander - Post-Quest Activities Poll Blog",
+      "url": "https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+      "category": "Future Updates"
     },
     {
       "ts": 1795564800000,
@@ -99,7 +105,7 @@
     },
     {
       "ts": 1793664000000,
-      "title": "Quest Month Kick Off, TFA Tweaks &amp; More",
+      "title": "Quest Month Kick Off, TFA Tweaks & More",
       "url": "https://secure.runescape.com/m=news/quest-month-kick-off-tfa-tweaks--more?oldschool=1",
       "category": "Game Updates"
     },
