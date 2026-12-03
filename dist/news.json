@@ -1,12 +1,24 @@
 {
-  "generatedAt": "2026-12-02T12:59:10.528Z",
+  "generatedAt": "2026-12-03T17:07:02.178Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 168,
+  "count": 170,
   "posts": [
+    {
+      "ts": 1796256000000,
+      "title": "New Player Mobile Updates",
+      "url": "https://secure.runescape.com/m=news/new-player-mobile-updates?oldschool=1",
+      "category": "Mobile"
+    },
+    {
+      "ts": 1796169600000,
+      "title": "Room For RuneScape? Free Trial &amp; Major Updates!",
+      "url": "https://secure.runescape.com/m=news/room-for-runescape-free-trial--major-updates?oldschool=1",
+      "category": "Community"
+    },
     {
       "ts": 1796083200000,
       "title": "The Graveyard and TFA Tweaks",
@@ -99,7 +111,7 @@
     },
     {
       "ts": 1793750400000,
-      "title": "Hardcore Worlds | OUT TODAY",
+      "title": "Hardcore Worlds - OUT TODAY",
       "url": "https://secure.runescape.com/m=news/hardcore-worlds--out-today?oldschool=1",
       "category": "Game Updates"
     },
