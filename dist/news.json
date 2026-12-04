@@ -1,12 +1,18 @@
 {
-  "generatedAt": "2026-12-03T17:07:02.178Z",
+  "generatedAt": "2026-12-04T22:24:33.073Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 170,
+  "count": 171,
   "posts": [
+    {
+      "ts": 1796342400000,
+      "title": "Gielinor Gazette - December 2026",
+      "url": "https://secure.runescape.com/m=news/gielinor-gazette---december-2026?oldschool=1",
+      "category": "Community"
+    },
     {
       "ts": 1796256000000,
       "title": "New Player Mobile Updates",
@@ -98,12 +104,6 @@
       "category": "Game Updates"
     },
     {
-      "ts": 1794182400000,
-      "title": "Deep Sea Diving Expansion",
-      "url": "https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1",
-      "category": "Future Updates"
-    },
-    {
       "ts": 1793836800000,
       "title": "Name Release Begins Today!",
       "url": "https://secure.runescape.com/m=news/name-release-begins-today?oldschool=1",
@@ -126,6 +126,12 @@
       "title": "Name Release Begins Soon!",
       "url": "https://secure.runescape.com/m=news/name-release-begins-soon?oldschool=1",
       "category": "Community"
+    },
+    {
+      "ts": 1793232000000,
+      "title": "Deep Sea Diving Expansion",
+      "url": "https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1",
+      "category": "Behind the Scenes"
     },
     {
       "ts": 1793145600000,
