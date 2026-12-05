@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T22:24:33.073Z",
+  "generatedAt": "2026-12-05T22:13:27.411Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 171,
+  "count": 170,
   "posts": [
     {
       "ts": 1796342400000,
@@ -1026,12 +1026,6 @@
       "title": "An Update On the Sailing XP Review",
       "url": "https://secure.runescape.com/m=news/an-update-on-the-sailing-xp-review?oldschool=1",
       "category": "Game Updates"
-    },
-    {
-      "ts": 1764460800000,
-      "title": "The Official OSRS Podcast Episode 4 With Guzu",
-      "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-4-with-guzu?oldschool=1",
-      "category": "Community"
     }
   ]
 }
