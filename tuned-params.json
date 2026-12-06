@@ -1,7 +1,7 @@
 {
-  "baselineDays": 7,
+  "baselineDays": 5,
   "trendDiscount": 1,
-  "score": 0.58134,
-  "samples": 19847,
-  "tunedAt": "2026-11-29T13:48:03.651Z"
+  "score": 3.02026,
+  "samples": 19676,
+  "tunedAt": "2026-12-06T13:54:47.524Z"
 }
