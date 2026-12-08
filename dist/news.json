@@ -1,12 +1,18 @@
 {
-  "generatedAt": "2026-12-06T22:18:00.870Z",
+  "generatedAt": "2026-12-08T04:08:45.206Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 170,
+  "count": 169,
   "posts": [
+    {
+      "ts": 1796601600000,
+      "title": "Home for the Holidays",
+      "url": "https://secure.runescape.com/m=news/home-for-the-holidays?oldschool=1",
+      "category": "Community"
+    },
     {
       "ts": 1796342400000,
       "title": "Gielinor Gazette - December 2026",
@@ -99,7 +105,7 @@
     },
     {
       "ts": 1794355200000,
-      "title": "Quest Month: Week Two &amp; TFA Changes",
+      "title": "Quest Month: Week Two & TFA Changes",
       "url": "https://secure.runescape.com/m=news/quest-month-week-two--tfa-changes?oldschool=1",
       "category": "Game Updates"
     },
@@ -1014,18 +1020,6 @@
       "title": "The Official OSRS Podcast Episode 5 With Mod North",
       "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-5-with-mod-north?oldschool=1",
       "category": "Community"
-    },
-    {
-      "ts": 1764720000000,
-      "title": "Sailing XP Review & Further Fixes",
-      "url": "https://secure.runescape.com/m=news/sailing-xp-review--further-fixes?oldschool=1",
-      "category": "Game Updates"
-    },
-    {
-      "ts": 1764720000000,
-      "title": "An Update On the Sailing XP Review",
-      "url": "https://secure.runescape.com/m=news/an-update-on-the-sailing-xp-review?oldschool=1",
-      "category": "Game Updates"
     }
   ]
 }
