@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:08:45.206Z",
+  "generatedAt": "2026-12-09T01:13:08.574Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
@@ -7,6 +7,12 @@
   "backfillDays": 370,
   "count": 169,
   "posts": [
+    {
+      "ts": 1796688000000,
+      "title": "Game Status Information Centre",
+      "url": "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1",
+      "category": "Technical"
+    },
     {
       "ts": 1796601600000,
       "title": "Home for the Holidays",
@@ -90,12 +96,6 @@
       "title": "Melvor Idle 2: A RuneScape Adventure - Early Access Out Now!",
       "url": "https://secure.runescape.com/m=news/a=13/melvor-idle-2-a-runescape-adventure---early-access-out-now?oldschool=1",
       "category": "Community"
-    },
-    {
-      "ts": 1794614400000,
-      "title": "Game Status Information Centre",
-      "url": "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1",
-      "category": "Technical"
     },
     {
       "ts": 1794528000000,
