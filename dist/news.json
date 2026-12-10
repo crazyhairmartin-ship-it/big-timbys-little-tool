@@ -1,12 +1,18 @@
 {
-  "generatedAt": "2026-12-09T01:13:08.574Z",
+  "generatedAt": "2026-12-10T05:35:01.296Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 169,
+  "count": 170,
   "posts": [
+    {
+      "ts": 1796774400000,
+      "title": "New Player Mobile Updates &amp; More",
+      "url": "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1",
+      "category": "Game Updates"
+    },
     {
       "ts": 1796688000000,
       "title": "Game Status Information Centre",
@@ -98,12 +104,6 @@
       "category": "Community"
     },
     {
-      "ts": 1794528000000,
-      "title": "The Reaper&apos;s Raffle | Hardcore Worlds",
-      "url": "https://secure.runescape.com/m=news/the-reapers-raffle--hardcore-worlds?oldschool=1",
-      "category": "Community"
-    },
-    {
       "ts": 1794355200000,
       "title": "Quest Month: Week Two & TFA Changes",
       "url": "https://secure.runescape.com/m=news/quest-month-week-two--tfa-changes?oldschool=1",
@@ -131,6 +131,12 @@
       "ts": 1793664000000,
       "title": "Name Release Begins Soon!",
       "url": "https://secure.runescape.com/m=news/name-release-begins-soon?oldschool=1",
+      "category": "Community"
+    },
+    {
+      "ts": 1793664000000,
+      "title": "The Reaper's Raffle - Hardcore Worlds",
+      "url": "https://secure.runescape.com/m=news/the-reapers-raffle--hardcore-worlds?oldschool=1",
       "category": "Community"
     },
     {
