@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T07:30:49.122Z",
+  "generatedAt": "2026-12-12T07:30:56.092Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 170,
+  "count": 169,
   "posts": [
     {
       "ts": 1796774400000,
@@ -1020,12 +1020,6 @@
       "title": "Player Support: 2025 Roundup",
       "url": "https://secure.runescape.com/m=news/player-support-2025-roundup?oldschool=1",
       "category": "News"
-    },
-    {
-      "ts": 1765065600000,
-      "title": "The Official OSRS Podcast Episode 5 With Mod North",
-      "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-5-with-mod-north?oldschool=1",
-      "category": "Community"
     }
   ]
 }
