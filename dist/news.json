@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T05:30:25.762Z",
+  "generatedAt": "2026-12-15T11:54:27.032Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 169,
+  "count": 167,
   "posts": [
     {
       "ts": 1796774400000,
@@ -1008,18 +1008,6 @@
       "title": "Player Designed Island Competition",
       "url": "https://secure.runescape.com/m=news/player-designed-island-competition?oldschool=1",
       "category": "Community"
-    },
-    {
-      "ts": 1765324800000,
-      "title": "Christmas Event 2025",
-      "url": "https://secure.runescape.com/m=news/christmas-event-2025?oldschool=1",
-      "category": "Game Updates"
-    },
-    {
-      "ts": 1765324800000,
-      "title": "Player Support: 2025 Roundup",
-      "url": "https://secure.runescape.com/m=news/player-support-2025-roundup?oldschool=1",
-      "category": "News"
     }
   ]
 }
