@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T11:54:27.032Z",
+  "generatedAt": "2026-12-16T07:19:17.846Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 167,
+  "count": 166,
   "posts": [
     {
       "ts": 1796774400000,
@@ -1001,12 +1001,6 @@
       "ts": 1765670400000,
       "title": "The Official OSRS Podcast Episode 6 With Mod Rice",
       "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-6-with-mod-rice?oldschool=1",
-      "category": "Community"
-    },
-    {
-      "ts": 1765411200000,
-      "title": "Player Designed Island Competition",
-      "url": "https://secure.runescape.com/m=news/player-designed-island-competition?oldschool=1",
       "category": "Community"
     }
   ]
