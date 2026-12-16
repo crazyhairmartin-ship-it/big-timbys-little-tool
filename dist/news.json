@@ -1,12 +1,24 @@
 {
-  "generatedAt": "2026-12-16T07:19:17.846Z",
+  "generatedAt": "2026-12-16T22:32:28.433Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 166,
+  "count": 167,
   "posts": [
+    {
+      "ts": 1797379200000,
+      "title": "Christmas 2026 &amp; Native Mobile GE Notifications",
+      "url": "https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1",
+      "category": "Game Updates"
+    },
+    {
+      "ts": 1797379200000,
+      "title": "Community Spotlight: GothOSRS",
+      "url": "https://secure.runescape.com/m=news/community-spotlight-gothosrs?oldschool=1",
+      "category": "Community"
+    },
     {
       "ts": 1796774400000,
       "title": "New Player Mobile Updates &amp; More",
@@ -87,15 +99,9 @@
     },
     {
       "ts": 1794873600000,
-      "title": "Melvor Idle 2: A RuneScape Adventure - Early Access Out Now!",
-      "url": "https://secure.runescape.com/m=news/melvor-idle-2-a-runescape-adventure---early-access-out-now?oldschool=1",
-      "category": "Community"
-    },
-    {
-      "ts": 1794873600000,
-      "title": "Jagex Accounts Now Required: Here&apos;s What To Do",
+      "title": "Jagex Accounts Now Required: Here's What To Do",
       "url": "https://secure.runescape.com/m=news/jagex-accounts-now-required-heres-what-to-do?oldschool=1",
-      "category": "Technical"
+      "category": "Website"
     },
     {
       "ts": 1794873600000,
