@@ -1,12 +1,24 @@
 {
-  "generatedAt": "2026-12-16T22:32:28.433Z",
+  "generatedAt": "2026-12-17T19:37:12.957Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 167,
+  "count": 169,
   "posts": [
+    {
+      "ts": 1797465600000,
+      "title": "Membership Weekend: New and Returning Players",
+      "url": "https://secure.runescape.com/m=news/membership-weekend-new-and-returning-players?oldschool=1",
+      "category": "Community"
+    },
+    {
+      "ts": 1797465600000,
+      "title": "Dungeons of Gielinor: Rewards and Bosses",
+      "url": "https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+      "category": "Dev Blogs"
+    },
     {
       "ts": 1797379200000,
       "title": "Christmas 2026 &amp; Native Mobile GE Notifications",
@@ -93,7 +105,7 @@
     },
     {
       "ts": 1794960000000,
-      "title": "Quest Month Week 3 &amp; TFA Practice Mode",
+      "title": "Quest Month Week 3 & TFA Practice Mode",
       "url": "https://secure.runescape.com/m=news/quest-month-week-3--tfa-practice-mode?oldschool=1",
       "category": "Game Updates"
     },
