@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T19:35:46.049Z",
+  "generatedAt": "2026-12-19T19:01:55.862Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 170,
+  "count": 169,
   "posts": [
     {
       "ts": 1797465600000,
@@ -1020,12 +1020,6 @@
       "title": "More Sailing and Interface Changes",
       "url": "https://secure.runescape.com/m=news/more-sailing-and-interface-changes?oldschool=1",
       "category": "Game Updates"
-    },
-    {
-      "ts": 1765670400000,
-      "title": "The Official OSRS Podcast Episode 6 With Mod Rice",
-      "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-6-with-mod-rice?oldschool=1",
-      "category": "Community"
     }
   ]
 }
