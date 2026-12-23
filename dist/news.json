@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T20:44:04.758Z",
+  "generatedAt": "2026-12-23T20:29:50.951Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 169,
+  "count": 168,
   "posts": [
     {
       "ts": 1797811200000,
@@ -36,12 +36,6 @@
       "title": "Community Spotlight: GothOSRS",
       "url": "https://secure.runescape.com/m=news/community-spotlight-gothosrs?oldschool=1",
       "category": "Community"
-    },
-    {
-      "ts": 1797379200000,
-      "title": "Christmas 2026 & Native Mobile GE Notifications",
-      "url": "https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1",
-      "category": "Game Updates"
     },
     {
       "ts": 1796774400000,
