@@ -1,12 +1,18 @@
 {
-  "generatedAt": "2026-12-23T20:29:50.951Z",
+  "generatedAt": "2026-12-24T20:30:33.388Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 168,
+  "count": 169,
   "posts": [
+    {
+      "ts": 1798070400000,
+      "title": "The Official OSRS Podcast Episode 21 With Mod Ash",
+      "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-21-with-mod-ash?oldschool=1",
+      "category": "Community"
+    },
     {
       "ts": 1797811200000,
       "title": "Thank You For 2026 and Merry Christmas!",
@@ -92,12 +98,6 @@
       "category": "Community"
     },
     {
-      "ts": 1795737600000,
-      "title": "The Chosen Commander - Post-Quest Activities Poll Blog",
-      "url": "https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
-      "category": "Future Updates"
-    },
-    {
       "ts": 1795564800000,
       "title": "The Graveyard - Quest Month Week IV",
       "url": "https://secure.runescape.com/m=news/the-graveyard--quest-month-week-iv?oldschool=1",
@@ -108,6 +108,12 @@
       "title": "Gielinor Gazette - November 2026",
       "url": "https://secure.runescape.com/m=news/gielinor-gazette---november-2026?oldschool=1",
       "category": "Community"
+    },
+    {
+      "ts": 1795046400000,
+      "title": "The Chosen Commander - Post-Quest Activities Poll Blog",
+      "url": "https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+      "category": "Behind the Scenes"
     },
     {
       "ts": 1794960000000,
