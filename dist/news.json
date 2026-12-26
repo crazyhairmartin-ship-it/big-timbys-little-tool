@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T20:27:53.299Z",
+  "generatedAt": "2026-12-26T19:19:30.341Z",
   "sources": [
     "https://secure.runescape.com/m=news/latest_news.rss?oldschool=1",
     "https://oldschool.runescape.wiki/api.php"
   ],
   "backfillDays": 370,
-  "count": 169,
+  "count": 168,
   "posts": [
     {
       "ts": 1798070400000,
@@ -1013,12 +1013,6 @@
       "ts": 1766966400000,
       "title": "The Official OSRS Podcast Episode 8 With B0aty",
       "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-8-with-b0aty?oldschool=1",
-      "category": "Community"
-    },
-    {
-      "ts": 1766275200000,
-      "title": "The Official OSRS Podcast Episode 7 With Solo Mission",
-      "url": "https://secure.runescape.com/m=news/the-official-osrs-podcast-episode-7-with-solo-mission?oldschool=1",
       "category": "Community"
     }
   ]
